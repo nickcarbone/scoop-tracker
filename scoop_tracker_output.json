@@ -108,7 +108,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:19:57+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.tmz.com/2026/12/18/haylie-duff-matthew-rosenberg-settle-custody-battle/",
@@ -275,7 +275,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:34:34+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.latimes.com/california/story/2026-12-19/private-lunch-covert-eavesdropping-inside-legal-battle-over-lax-people-mover",
@@ -480,7 +480,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:49:07+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333?cmp=rss",
@@ -868,6 +868,41 @@
     "is_new": false
   },
   {
+    "link": "https://www.latimes.com/environment/story/2026-12-19/judge-orders-trump-admin-to-reinstate-1-25-billion-in-canceled-california-clean-energy-funds",
+    "source": "Los Angeles Times",
+    "title": "A win for UC faculty on clean energy as judge orders Trump admin to reinstate $1.25 billion",
+    "summary": "<p>The ruling comes after University of California researchers challenged the administration's targeting of blue states for 284 project cancelations in 2025.</p>",
+    "byline_count": 1,
+    "author_names": [
+      "Noah Haggerty"
+    ],
+    "total_score": 5,
+    "matched_categories": [
+      "primary_source"
+    ],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:13:45+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.tmz.com/2026/12/19/barry-williams-brady-bunch-house-tour/",
+    "source": "TMZ",
+    "title": "'The Brady Bunch' Star Barry Williams Gives Tour of Famous House",
+    "summary": "Here's a story of a man named Barry Williams -- who played Greg on the hit show \"The Brady Bunch\" and recently returned to the very house that started it all ... and TMZ has the video. In the exclusive video, obtained by TMZ, Barry offered a rare&hellip;",
+    "byline_count": 2,
+    "author_names": [
+      "Tim McGovern",
+      "Eric Wilson"
+    ],
+    "total_score": 5,
+    "matched_categories": [
+      "exclusivity"
+    ],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T22:54:16+00:00",
+    "is_new": true
+  },
+  {
     "link": "https://www.tmz.com/2026/12/19/jojo-siwa-performs-after-chris-hughes-breakup/",
     "source": "TMZ",
     "title": "JoJo Siwa Sings Breakup Anthems After Split From Chris Hughes",
@@ -883,7 +918,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:16:54+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
@@ -1029,7 +1064,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:24:30+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/us-jacky-liang-death-sparks-global-outrage-anti-asian-hate/107515782",
@@ -1046,7 +1081,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:45:30+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nature.com/articles/d41586-026-04164-y",
@@ -1059,7 +1094,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T00:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -1076,7 +1111,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:43:28+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.axios.com/2026/12/19/congress-china-ai-national-debt-social-security",
@@ -1089,7 +1124,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:45:05+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.tmz.com/2026/12/19/bono-los-angeles-investment-property-alleged-trespasser/",
@@ -2118,7 +2153,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:14:46+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
@@ -2133,7 +2168,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:18:22+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.seattletimes.com/seattle-news/how-ice-says-the-sea-tac-airport-arrests-unfolded/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
@@ -2768,6 +2803,184 @@
     "is_new": false
   },
   {
+    "link": "https://www.abc.net.au/news/2026-12-20/southern-highlands-after-hours-gp-closure-aged-care/107510934",
+    "source": "ABC Australia",
+    "title": "Aged care homes warn of more hospital trips as rural GP service closes",
+    "summary": "Aged care providers in the New South Wales Southern Highlands say losing on-call GPs in January could mean more ambulance trips to hospital for frail residents.",
+    "byline_count": 2,
+    "author_names": [
+      "Kelly Fuller",
+      "Grace Crivellaro"
+    ],
+    "total_score": 2,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:44:57+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/turbulent-year-for-farming-in-wa/107503320",
+    "source": "ABC Australia",
+    "title": "'Incredible' yield for WA farmers, despite fuel and fertiliser shortages",
+    "summary": "West Australian grain farmers are on track to produce just over 23 million tonnes this season, despite low rainfall and concerns over the supply of diesel and fertiliser.",
+    "byline_count": 2,
+    "author_names": [
+      "Callum Liddelow",
+      "Mark Bennett"
+    ],
+    "total_score": 2,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:02:34+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550",
+    "source": "ABC Australia",
+    "title": "Experts warn of privacy concerns with AI toys targeted at children",
+    "summary": "A new wave of AI toys are being marketed ahead of Christmas, raising concerns about the potential for serious invasions of privacy.",
+    "byline_count": 2,
+    "author_names": [
+      "Gavin McGrath",
+      "Kristofor Lawson"
+    ],
+    "total_score": 2,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T22:35:21+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.cbc.ca/news/canada/edmonton/alberta-covid-19-sars-cov-2-tests-9.7469009?cmp=rss",
+    "source": "CBC News",
+    "title": "COVID-19 virus spreading quickly through Alberta, health data shows",
+    "summary": "<img alt=\"Transmission electron micrograph of a SARS-CoV-2 virus particle isolated from a patient sample and cultivated in cell culture. The prominent projections (red) seen on the outside of the virus particle (blue) are spike proteins. This fringe of proteins enables the virus to attach to and infect host cells and then replicate. Image captured at the NIAID Integrated Research Facility (IRF) in Fort Detrick, Maryland. Credit: NIAID\" height=\"349\" src=\"https://i.cbc.ca/ais/1.6978743,1695750935000/full/max/0/default.jpg?im=Crop%2Crect%3D%28206%2C298%2C1609%2C905%29%3B\" title=\"Transmission electron micrograph of a SARS-CoV-2 virus particle. Around the world, scientists are striving to parse out just how risky a COVID-19 infection is at this point in time.\" width=\"620\" /><p>The virus that causes COVID-19 has been spreading quickly throughout Alberta since the start of November, provincial public health data shows.</p>",
+    "byline_count": 2,
+    "author_names": [
+      "Nicholas Frew",
+      "Tristan Mottershead"
+    ],
+    "total_score": 2,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T22:17:08+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
+    "source": "South China Morning Post",
+    "title": "East Timor took precautions over Asean-linked Hong Kong centre after report: Gusmao",
+    "summary": "East Timor\u2019s prime minister has said his country immediately took precautions over potential collaborations with a new Asean-linked economic and trade centre in Hong Kong, after a South China Morning Post report about a controversial co-founder.\nThe SCMP reported on Saturday morning that Liu Chi, or Charles C. Liu, one of the founders of the Asean Hong Kong Economic and Trade Centre, was the subject of a civil lawsuit brought by the US Securities and Exchange Commission (SEC) in 2016, over the...",
+    "byline_count": 1,
+    "author_names": [
+      "Denise Tsang"
+    ],
+    "total_score": 2,
+    "matched_categories": [
+      "primary_source"
+    ],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:00:10+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.thecipherbrief.com/ukraines-f-16s-are-its-air-forces-backbone-keep-them-flying",
+    "source": "The Cipher Brief",
+    "title": "Ukraine\u2019s F-16s Are Its Air Force\u2019s Backbone. Keep Them Flying.",
+    "summary": "<p>Kyiv needs 40 additional F-16 fighter jets to counter Russia\u2019s nightly bombardment of Ukrainian cities, President Volodymyr Zelenskyy has <a href=\"https://www.pravda.com.ua/eng/news/2026/11/17/8063323/\" rel=\"noopener noreferrer\" target=\"_blank\">warned</a>. More airframes would certainly be a boon for Ukraine\u2019s overstretched fleet. But Ukraine also needs help with maintenance, modifications, and munitions for the roughly 40 Fighting Falcons it already has.</p><p><strong>F-16: Cornerstone of Ukrainian Air Force</strong></p><p>At present, Ukraine mainly uses its F-16s to combat drones and cruise missiles. That mission has grown especially important this year as Russia has <a href=\"https://militarnyi.com/en/news/russia-ramps-up-geran-4-5-jet-drone-production-to-4-000-per-month/\" rel=\"noopener noreferrer\" target=\"_blank\">surged</a> production of Geran-4 jet-powered one-way attack drones and small, low-cost <a href=\"https://www.longwarjournal.org/archives/2026/07/russias-banderol-low-cost",
+    "byline_count": 2,
+    "author_names": [
+      "Rear Adm. (Ret.) Mark Montgomery",
+      "John Hardie"
+    ],
+    "total_score": 2,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-18T19:05:09+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.scmp.com/week-asia/people/article/3378578/saved-birth-denied-family-japans-infant-care-subsidies-draw-fire",
+    "source": "South China Morning Post",
+    "title": "Saved at birth, denied a family? Japan\u2019s infant-care subsidies draw fire",
+    "summary": "Child welfare campaigners are challenging Japan\u2019s long-held practice of placing unwanted infants in institutions rather than with foster or adoptive families, after a city in Osaka prefecture announced in July plans to build a new care facility for children under three.\nThe local authorities in Izumisano said the facility was needed to cope with the number of newborns given up by mothers through a confidential birth programme or an anonymous \u201cbaby hatch\u201d set to open in the city next year.\nThe...",
+    "byline_count": 1,
+    "author_names": [
+      "Julian Ryall"
+    ],
+    "total_score": 2,
+    "matched_categories": [
+      "sourcing_depth"
+    ],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:00:10+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "Iran claims the US is arming dissidents. Is it true?",
+    "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+    "byline_count": 2,
+    "author_names": [
+      "Mahmoud Sayed",
+      "David Mac Dougall"
+    ],
+    "total_score": 2,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:44:32+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+    "byline_count": 2,
+    "author_names": [
+      "Jake Kwon",
+      "Leehyun Choi"
+    ],
+    "total_score": 2,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:05:29+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "Iran war live: Tehran warns US of \u2018greater\u2019 risks if fighting resumes",
+    "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+    "byline_count": 2,
+    "author_names": [
+      "Kristina Harazim",
+      "Mohammed R Mhawish"
+    ],
+    "total_score": 2,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:00:26+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
+    "source": "ABC News",
+    "title": "Vance spars with hecklers as he addresses Turning Point USA crowd",
+    "summary": "A speech intended as a \"rallying cry for young Americans\" turned into chaos as soon as Vice President JD Vance went on stage at a Turning Point USA event Saturday.",
+    "byline_count": 2,
+    "author_names": [
+      "Hannah Demissie",
+      "Emily Chang"
+    ],
+    "total_score": 2,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:45:20+00:00",
+    "is_new": true
+  },
+  {
     "link": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820",
     "source": "ABC Australia",
     "title": "Antisemitism royal commission 'vindicates' fears over online hate",
@@ -2781,7 +2994,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:33:35+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582",
@@ -2797,7 +3010,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:35:24+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbc.ca/news/canada/saskatchewan/sharing-intimate-images-9.7467817?cmp=rss",
@@ -2813,7 +3026,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T11:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://feeds.texastribune.org/link/16799/17572958/texas-abortion-ban-lawsuit-tierra-walker-san-antonio-bexar-county",
@@ -2830,7 +3043,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:40:27+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/",
@@ -2846,7 +3059,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:37:05+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
@@ -2862,7 +3075,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:56:45+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/",
@@ -2877,7 +3090,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:30:08+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
@@ -2893,7 +3106,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:26:14+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://abcnews.com/US/woman-missing-ahead-family-cruise-found-dead-florida/story?id=139064944",
@@ -2909,7 +3122,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:57:20+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
@@ -2925,7 +3138,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:02:27+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
@@ -2941,7 +3154,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:35:02+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html",
@@ -2956,7 +3169,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-18T19:46:19+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
@@ -6969,7 +7182,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:30:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/",
@@ -6986,7 +7199,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:14:18+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
@@ -7003,7 +7216,7 @@
     ],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:04:16+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.wired.com/story/best-sonos-deals-december-2026/",
@@ -8511,6 +8724,1201 @@
     "is_new": false
   },
   {
+    "link": "https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090",
+    "source": "ABC Australia",
+    "title": "Live: Carey, Starc leave field with injuries as Australia's woes deepen",
+    "summary": "Both Mitchell Starc and Alex Carey leave the field due to injury in a horror morning session for Australia at Adelaide Oval, with New Zealand building towards a big lead on day four. Follow live.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:08:01+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
+    "source": "Deadline",
+    "title": "Danny Boyle Explains Sony Wants \u201cA Little Bit Of A Gap\u201d Before \u201928 Years Later III\u2019 After Releasing \u2018Bone Temple\u2019 \u201cToo Quickly\u201d",
+    "summary": "With a script completed for the concluding installment in his 28 Years Later trilogy, Danny Boyle hopes it won&#8217;t take another three decades to make. The Oscar winner noted that Alex Garland has written another &#8220;wonderful script&#8221; for the next sequel but Sony wants &#8220;a little bit of a gap&#8221; between this year&#8217;s 28 Weeks [&#8230;]",
+    "byline_count": 1,
+    "author_names": [
+      "Glenn Garner"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:53:38+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/",
+    "source": "Deadline",
+    "title": "Zendaya Felt \u201cInherently Protective\u201d Playing Mother Of Teens In \u2018Dune: Part Three\u2019: \u201cIt Wasn\u2019t Hard At All\u201d",
+    "summary": "With a time jump in Dune: Part Three, Zendaya had to get in touch with her maternal side to reprise her role as Chani. The Golden Globe winner noted that it &#8220;wasn&#8217;t hard at all&#8221; playing a mother to teenage twin characters Ghanima (Ida Brooke) and Leto II (Nakoa-Wolf Momoa), despite being only 30 in [&#8230;]",
+    "byline_count": 1,
+    "author_names": [
+      "Glenn Garner"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:34:37+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/",
+    "source": "Variety",
+    "title": "Zendaya Sent Denis Villeneuve an Episode of \u2018Euphoria\u2019 Before Auditioning for \u2018Dune\u2019: \u2018I Know I Did Disney Before, But I Can Do Other Things!\u2019",
+    "summary": "Today, Zendaya is one of Gen Z\u2019s definitive leading ladies. But when it came time to audition for Denis Villeneuve\u2019s first \u201cDune\u201d film, the actress was still largely seen as a Disney star who hadn&#8217;t yet broken out into a more grown-up role. Luckily for her, HBO\u2019s \u201cEuphoria,\u201d which would go on to become a [&#8230;]",
+    "byline_count": 1,
+    "author_names": [
+      "Payton Turkeltaub"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:32:47+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
+    "source": "Deadline",
+    "title": "\u2018Donnie Darko\u2019 Writer/Director Says Sequel Book Has \u201cThree Movies\u2019 Worth Of Material,\u201d Would Bring Back \u201cEntire Original Cast\u201d",
+    "summary": "After 25 years, Donnie Darko creator Richard Kelly is ready to turn back the doomsday clock for a sequel. The writer/director of the 2001 sci-fi thriller noted that his new follow-up novel, The Philosophy of Time Travel, which he wrote after development on a sequel stalled, contains &#8220;three movies&#8217; worth of material&#8221; for future movies, [&#8230;]",
+    "byline_count": 1,
+    "author_names": [
+      "Glenn Garner"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:04:33+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
+    "source": "Variety",
+    "title": "Denis Villeneuve Says \u2018Dune 3\u2019 Has \u2018No AI,\u2019 But He Doesn\u2019t Judge Directors Who Use It: If It\u2019s \u2018An Extension of Human Creativity, That\u2019s OK\u2019",
+    "summary": "Denis Villeneuve is doubling down on his anti-AI stance. In a new interview with the Los Angeles Times, the \u201cDune: Part Three\u201d director discussed not using the technology for the franchise&#8217;s third film, and why it would be counterproductive to his practice as a filmmaker if he did. \u201cThere\u2019s no AI in the film. There\u2019s [&#8230;]",
+    "byline_count": 1,
+    "author_names": [
+      "Payton Turkeltaub"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:08:40+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/sydney-thunder-sixers-bbl-last-ball/107521018",
+    "source": "ABC Australia",
+    "title": "Last-ball drama as Thunder upsets Sixers in BBL derby",
+    "summary": "A rain-affected Sydney BBL derby ends with a contentious decision over a wide delivery as the Thunder sneak home against the Sixers.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:28:10+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://pagesix.com/2026/12/19/celebrity-news/niall-horan-sparks-fan-concern-after-canceling-us-tour-dates/",
+    "source": "Page Six",
+    "title": "Niall Horan sparks concern after abruptly canceling several US tour dates, fans \u2018very worried\u2019",
+    "summary": "Horan apologized to fans for \"any disappointment and inconvenience\" the cancellations may have caused.",
+    "byline_count": 1,
+    "author_names": [
+      "Audrey Rock"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:05:48+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.latimes.com/california/story/2026-12-19/snow-high-tides-headed-to-southern-california-during-christmas-week",
+    "source": "Los Angeles Times",
+    "title": "Snow, high tides headed to Southern California during Christmas week. Expect travel disruptions",
+    "summary": "<p>Strong storms, 70 mph winds, mountain snow and extreme king tides threaten Southern California travel over Christmas week, with Amtrak service suspended.</p>",
+    "byline_count": 1,
+    "author_names": [
+      "Grace Toohey"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:24:53+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://pagesix.com/2026/12/19/celebrity-news/jamie-lee-curtis-marks-anniversary-with-christopher-guest-shares-photo-of-grandson/",
+    "source": "Page Six",
+    "title": "Jamie Lee Curtis shares adorable photo of grandson to mark 42nd anniversary with husband Christopher Guest",
+    "summary": "Curtis and Guest tied the knot back in 1984.",
+    "byline_count": 1,
+    "author_names": [
+      "Audrey Rock"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:50:34+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://pagesix.com/2026/12/19/celebrity-news/kat-dennings-recalls-studio-exec-body-shaming-her-over-her-arms/",
+    "source": "Page Six",
+    "title": "Kat Dennings recalls brutal body-shaming after studio exec demanded her \u2018thunderous\u2019 arms be hidden",
+    "summary": "Dennings previously defended Billie Eilish against body shamers.",
+    "byline_count": 1,
+    "author_names": [
+      "Audrey Rock"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:44:35+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.latimes.com/sports/lakers/story/2026-12-19/los-angeles-lakers-denver-nuggets-nba-game-recap",
+    "source": "Los Angeles Times",
+    "title": "Four Lakers, including Luka Doncic, ruled out against Denver",
+    "summary": "<p>Luka Doncic, who is coming off back-to-back 42-point performances, will not play against the Denver Nuggets as he continues to work back from a calf injury.</p>",
+    "byline_count": 1,
+    "author_names": [
+      "Thuc Nhi Nguyen"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:24:28+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://pagesix.com/2026/12/19/media/lily-collins-no-shows-emily-in-paris-event-after-learning-jd-vance-would-attend/",
+    "source": "Page Six",
+    "title": "Lily Collins no-shows \u2018Emily in Paris\u2019 event after learning JD Vance would attend",
+    "summary": "According to\u00a0Vanity Fair, Collins, 37, was expected to appear at French Ambassador Aur\u00e9lien Lechevallier's residence in Washington, D.C., for a short conversation about the popular Netflix series.",
+    "byline_count": 1,
+    "author_names": [
+      "Fox News"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:25:29+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://pagesix.com/2026/12/19/entertainment/how-to-watch-timothee-chalamet-host-the-last-snl-of-2026/",
+    "source": "Page Six",
+    "title": "Timoth\u00e9e Chalamet hosts the last \u2018SNL\u2019 of 2026\u2014Here\u2019s where to watch it",
+    "summary": "Chalamet becomes a four-timer tonight, as he hosts his second holiday episode.",
+    "byline_count": 1,
+    "author_names": [
+      "Angela Tricarico"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:30:00+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://pagesix.com/2026/12/19/celebrity-news/longtime-qvc-host-fights-back-tears-during-emotional-retirement-show-after-32-years/",
+    "source": "Page Six",
+    "title": "Longtime QVC host fights back tears during emotional retirement show after 32 years",
+    "summary": "\u201cIt\u2019s been an honor and a privilege to be in your home,\u201d he told viewers.",
+    "byline_count": 1,
+    "author_names": [
+      "Carson Blackwelder"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:07:38+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.latimes.com/sports/ucla/story/2026-12-19/no-9-ucla-men-capitalize-on-30-2-run-to-dominate-quinnipiac",
+    "source": "Los Angeles Times",
+    "title": "No. 9 UCLA wins fifth straight, dominates Quinnipiac without Trent Perry",
+    "summary": "<p>Jaylen Petty scores 20 of his 22 points in the first half to help lead No. 9 UCLA to a 114-46 victory over Quinnipiac despite playing without Trent Perry.</p>",
+    "byline_count": 1,
+    "author_names": [
+      "Connor Dullinger"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:50:45+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010",
+    "source": "ABC Australia",
+    "title": "Netanyahu urges toppling of new Israeli government amid violent protests",
+    "summary": "Ousted Israeli leader Benjamin Netanyahu is urging his supporters to continue demonstrating until Prime Minister Gadi Eisenkot's new coalition government has been brought down.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:51:49+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/wa-premier-roger-cook-reflects-on-2026/107515530",
+    "source": "ABC Australia",
+    "title": "Roger Cook eyes rare fourth Labor term despite 'toughest' year in office",
+    "summary": "Roger Cook sits down for an interview with ABC's state political reporter Courtney Withers and reflects on 2026, his toughest year as premier.",
+    "byline_count": 1,
+    "author_names": [
+      "Courtney Withers"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:15:20+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-bundesrat-dobrindt-li.3587609",
+    "source": "Sueddeutsche Zeitung",
+    "title": "Bundespolitik: AfD-Verbotsverfahren: \u00d6zdemir appelliert an Bund und L\u00e4nder",
+    "summary": "<img src=\"https://www.sueddeutsche.de/2026/12/20/40d117c7-3cc8-48c5-96b8-7f381e1ff11a.jpg?rect=222%2C0%2C3556%2C2667&amp;width=1000&amp;fm=jpg&amp;q=60\" /><p>Eine Mehrheit der 16 L\u00e4nder hat zugestimmt zu pr\u00fcfen, ob ein AfD-Verbotsantrag Aussicht auf Erfolg hat. Innenminister Dobrindt hat Bedenken \u2013 \u00d6zdemir fordert zu Kompromissbereitschaft auf.</p>",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:26:51+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092",
+    "source": "ABC Australia",
+    "title": "When Christmas means spreading love and joy to those who need it most",
+    "summary": "In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:00:00+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/gladstone-boy-hailed-a-hero-for-saving-dad/107516904",
+    "source": "ABC Australia",
+    "title": "An 11yo boy's quick thinking saved his dad's life",
+    "summary": "Brandon Newton's quick thinking and makeshift tourniquet helped save his father's life after a workshop accident severed an artery.",
+    "byline_count": 1,
+    "author_names": [
+      "Ava Timms"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T22:56:49+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200",
+    "source": "ABC Australia",
+    "title": "NSW rolls out vape recycling plan as battery fires plague rubbish trucks",
+    "summary": "The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.",
+    "byline_count": 1,
+    "author_names": [
+      "Jessica Kidd"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:12:39+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/darwin-catholic-church-installs-high-fence-antisocial-behaviour/107516252",
+    "source": "ABC Australia",
+    "title": "Bishop urges compassion after fence installed around historic NT cathedral",
+    "summary": "The Catholic Diocese of Darwin says it has been forced to install a large fence around its historic CBD cathedral, as the Top End city grapples with ongoing antisocial behaviour.",
+    "byline_count": 1,
+    "author_names": [
+      "Matt Garrick"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T22:41:43+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864",
+    "source": "ABC Australia",
+    "title": "Restaurant removes images after backlash over AI-altering of woman's ethnicity",
+    "summary": "A Canberra eatery has apologised after its use of AI resulted in the altering of guests and staff's identities, including a customer's ethnicity, in images on social media.",
+    "byline_count": 1,
+    "author_names": [
+      "Madeleine Rojahn"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:05:35+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/molly-picklum-wins-surfing-world-championship/107521122",
+    "source": "ABC Australia",
+    "title": "Aussie Molly Picklum wins back-to-back surfing world titles",
+    "summary": "Australian Molly Picklum has won her second-straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:04:41+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026",
+    "source": "ABC Australia",
+    "title": "The 89-year-old knitter defying gender roles",
+    "summary": "Jim Woods learned to knit as a young boy. He now uses his needle skills to make colourful quilts for sick children.",
+    "byline_count": 1,
+    "author_names": [
+      "Isabella Garrido"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:33:08+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/jetski-exclusion-zone-personal-watercraft-sa-government/107516322",
+    "source": "ABC Australia",
+    "title": "Jetski exclusion zones may be expanded to more Adelaide beaches",
+    "summary": "Jetskis and electric hydrofoils have been restricted over summer to within 200 metres of the shore at Henley Beach since last decade, and the state government's latest trial may only be the start for wider restrictions.",
+    "byline_count": 1,
+    "author_names": [
+      "Malcolm Sutton"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:29:29+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
+    "source": "CBS News",
+    "title": "This week on \"Sunday Morning\" (Dec. 20)",
+    "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+    "byline_count": 1,
+    "author_names": [
+      "David  Morgan"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:29:57+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/unmarked-veteran-graves-margaret-river/107489504",
+    "source": "ABC Australia",
+    "title": "Unknown no more, war veterans honoured with plaques on their bare graves",
+    "summary": "Pauline Graves was researching the Margaret River Cemetery and its records when she discovered 19 veterans of the world wars in unmarked plots.",
+    "byline_count": 1,
+    "author_names": [
+      "Gabrielle Becerra Mellet"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:02:07+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/two-people-charged-over-drouin-shooting/107317570",
+    "source": "ABC Australia",
+    "title": "Two people charged over shooting in Victoria's Gippsland region",
+    "summary": "A teenager and a man have been charged after an allegedly targeted shooting in Drouin this month.",
+    "byline_count": 1,
+    "author_names": [
+      "Madeleine Stuchbery"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:22:05+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+    "source": "ABC Australia",
+    "title": "Flights cancelled as QantasLink pilots begin week of industrial action",
+    "summary": "QantasLink pilots have begun a week-long period of industrial action, cancelling flights and throwing more into doubt.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:09:19+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.abc.net.au/news/2026-12-20/vice-presient-jd-vance-heckled-at-turning-point-americafest/107521102",
+    "source": "ABC Australia",
+    "title": "JD Vance faces hostile reception at Turning Point USA gathering",
+    "summary": "The US vice-president faces a difficult reception at a major gathering organised by the conservative youth group founded by the late Charlie Kirk.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:04:39+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+    "source": "CBS News",
+    "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+    "summary": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
+    "byline_count": 1,
+    "author_names": [
+      "Camilo  Montoya-Galvez"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:56:26+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+    "source": "CBS News",
+    "title": "Thousands of anti-government protesters rally in Tel Aviv",
+    "summary": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:06:20+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.businessinsider.com/reclaiming-christmas-traditions-after-divorce-2026-12",
+    "source": "Business Insider",
+    "title": "My ex-wife and I spent 7 years building Christmas traditions. After our divorce, I didn't know which ones to keep.",
+    "summary": "After my divorce, I stopped watching \"The Muppet Christmas Carol.\" Years later, I'm reclaiming the holiday tradition I shared with my ex-wife.",
+    "byline_count": 1,
+    "author_names": [
+      "Ella Mielniczenko"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T22:54:01+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-held-parade-in-downtown-vancouver-to-celebrate-historic-mls-cup-win-9.7469344?cmp=rss",
+    "source": "CBC News",
+    "title": "Whitecaps celebrate historic MLS Cup win with fans in downtown Vancouver",
+    "summary": "<img alt=\"Soccer players wave to cheering supporters from atop an open-air bus.\" height=\"349\" src=\"https://i.cbc.ca/ais/8ef2a34d-1448-45ac-ae51-d37e8e553eba,1797727664021/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C338%2C6500%2C3656%29%3B\" title=\"Vancouver Whitecaps&apos; Brian White, left, Bruno Caicedo, centre, and Ryan Gauld, right, celebrate and hoist the MLS Cup trophy during Saturday&apos;s championship parade in downtown Vancouver, a day after the club won its first Major League Soccer title.\" width=\"620\" /><p>Thousands of Vancouver Whitecaps supporters gathered in the city\u2019s downtown to celebrate the club's historic Major League Soccer championship.</p>",
+    "byline_count": 1,
+    "author_names": [
+      "Shaurya Kshatri"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:55:37+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://abcnews.com/video/139059635/",
+    "source": "ABC News",
+    "title": "WATCH:  Texas military dad surprises daughter",
+    "summary": "David Aylor, a soldier stationed at a military base in Washington state, surprised his 6-year-old daughter, Leilani, at her school library after they had not seen each other since last Christmas.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:43:39+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
+    "source": "South China Morning Post",
+    "title": "How Hong Kong can play a vital role in China\u2019s reunification project",
+    "summary": "The commemorations in China marking the 160th anniversary of Dr Sun Yat-sen\u2019s birth offered an occasion to honour one of its most celebrated historical figures, and an opportunity to reflect on the unfinished task of national reunification and the important role Hong Kong can play.\nSun, the revolutionary leader who helped bring an end to dynastic rule and establish China\u2019s first republic, occupies a special place in Chinese history. He is widely respected, including on both sides of the Taiwan...",
+    "byline_count": 1,
+    "author_names": [
+      "Regina Ip"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:30:06+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.scmp.com/news/hong-kong/education/article/3378725/why-share-hong-kongs-non-local-graduates-earning-top-honours-falling",
+    "source": "South China Morning Post",
+    "title": "Why is share of Hong Kong\u2019s non-local graduates earning top honours falling?",
+    "summary": "The share of non-local graduates earning top honours at Hong Kong\u2019s eight public universities has fallen from 34 to 29 per cent over the past decade, even as their overall numbers surged by two-thirds, official data shows.\nOver the same period, the proportion of local graduates securing first-class honours rose from 9 to 12 per cent, although they continued to trail far behind their non-local peers.\nUniversities and a senior academic administrator at one institution attributed the shifting...",
+    "byline_count": 1,
+    "author_names": [
+      "William Yiu"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:00:10+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378633/south-koreas-children-are-turning-ai-life-advice-can-it-be-trusted",
+    "source": "South China Morning Post",
+    "title": "South Korea\u2019s children are turning to AI for life advice. Can it be trusted?",
+    "summary": "The text message to South Korea\u2019s 112 emergency line reported suspected child abuse. The alleged offence? A mother who wanted her son to eat his kimchi.\nPolice officers visited the family\u2019s Seoul home on the strength of the schoolboy\u2019s message \u2013 but after questioning, they found no evidence of abuse and closed the case, the Dong-A Ilbo newspaper reported on Tuesday.\nThe boy\u2019s mother, who did not know he had contacted the authorities, was reportedly deeply shocked. South Korean police did not...",
+    "byline_count": 1,
+    "author_names": [
+      "Park Chan-kyong"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:00:06+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+    "source": "South China Morning Post",
+    "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
+    "summary": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month\u2019s midterm elections.\n\u201cI hear the few ankle biters out there \u2026 I know that there are a few people who wish that we had made even more progress over \u200cthe last couple of years,\u201d he said, acknowledging the boos. \u201cAnd I see a few of them...",
+    "byline_count": 1,
+    "author_names": [
+      "Reuters"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:24:58+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
+    "source": "South China Morning Post",
+    "title": "\u2018Shanghai Papa\u2019 funds surgery for Chinese girl who crawled to move \u2013 now wins races",
+    "summary": "A 15-year-old girl from China recently won gold at her provincial games for persons with disabilities. But eight years ago, she could not even stand \u2013 and might never have learned to walk without the help of a group of kind-hearted people in Shanghai.\nLi Yaofen, from Yunnan province in southwestern China, could only crawl by pushing herself with her upper body because of a disability affecting her legs. As a child, she was nicknamed \u201ccrab girl\u201d for the way she moved around and had to be carried...",
+    "byline_count": 1,
+    "author_names": [
+      "Fran Lu"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:11:53+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "UN set for caretaker leader: Here\u2019s what we know",
+    "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
+    "byline_count": 1,
+    "author_names": [
+      "Al Jazeera Staff"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:11:19+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
+    "source": "South China Morning Post",
+    "title": "How Hong Kong\u2019s building cost crunch is forcing a rethink of industrial property projects",
+    "summary": "Hong Kong\u2019s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable.\nBuilding industrial and logistics facilities in the city cost nearly, or more than, US$2,500 per square metre, over 60 per cent above the Asia-Pacific region\u2019s average, according to a report published by property consultancy JLL in late October.\nAt the same time, rents for modern...",
+    "byline_count": 1,
+    "author_names": [
+      "Peggy Ye"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:00:07+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections",
+    "source": "South China Morning Post",
+    "title": "Malaysia says BTS concerts not direct source of flu, Covid-19 infections",
+    "summary": "Those displaying symptoms of influenza and Covid-19 after attending a BTS concert on December 12 and 13 in Kuala Lumpur cannot attribute their infection to the event, according to Malaysia\u2019s health ministry.\nIn a statement on Saturday, the ministry said exposure could have occurred before, during or after the event, noting that both viruses circulate year-round and spread more easily in crowded, close-contact settings.\n\u201cIndividuals who confirmed positive for influenza A or Covid-19 after...",
+    "byline_count": 1,
+    "author_names": [
+      "The Star"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:51:19+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments",
+    "source": "South China Morning Post",
+    "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
+    "summary": "US first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her.\n\u201cYour accusations and innuendo are lies, [Thomas] Massie. My statement regarding this issue has been public for months,\u201d Melania Trump said in a social media post.\n\u201cQuote a single passage that proves your point about me if you actually stand behind your...",
+    "byline_count": 1,
+    "author_names": [
+      "Agence France-Presse"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:28:29+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "Arsenal vs Manchester United: Premier League \u2013 teams, prediction, lineups",
+    "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
+    "byline_count": 1,
+    "author_names": [
+      "Kevin Hand"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T22:11:36+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.scmp.com/news/hong-kong/society/article/3378737/hong-kong-records-103-degrees-winter-low-amid-strong-monsoon-signal",
+    "source": "South China Morning Post",
+    "title": "Hong Kong records 10.3 degrees winter low amid strong monsoon signal",
+    "summary": "Temperatures in Hong Kong fell to a winter low of 10.3 degrees Celsius (50.5 Fahrenheit) on Sunday morning, with the weather expected to be cool over the Christmas period, according to the Observatory.\nThe forecaster issued a strong monsoon signal at 9.45am on Sunday, saying strong winds with a mean speed exceeding 40km/h (24.9mph) were expected from the north.\n\u201cLocally, temperatures this morning generally fell to around 10 degrees in the urban areas and a couple of degrees lower in the New...",
+    "byline_count": 1,
+    "author_names": [
+      "SCMP Reporter"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:31:26+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "Seven killed as Hasina\u2019s supporters clash with Bangladeshi security forces",
+    "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+    "byline_count": 1,
+    "author_names": [
+      "Al Jazeera Staff"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:46:30+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844",
+    "source": "NBC News",
+    "title": "Powerful storm system threatens holiday travel rush",
+    "summary": "A powerful cross-country storm system is threatening to disrupt the holiday travel rush just in time for Christmas week. NBC News\u2019 Ryan Chandler reports.",
+    "byline_count": 1,
+    "author_names": [
+      "NBC News"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:13:08+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560",
+    "source": "NBC News",
+    "title": "Vance heckled in speech before conservative activists",
+    "summary": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday, a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president. NBC News\u2019 Kelly O\u2019Donnell reports.",
+    "byline_count": 1,
+    "author_names": [
+      "NBC News"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:47:25+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+    "source": "NPR",
+    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+    "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+    "byline_count": 1,
+    "author_names": [
+      "Chandelis Duster"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:38:41+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+    "source": "NBC News",
+    "title": "Thousands protest in Israel\u2019s biggest demonstration yet since Eisenkot took office",
+    "summary": "Thousands of anti-government protesters were gathered in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month. NBC News\u2019 Matt Bradley reports from Tel Aviv.",
+    "byline_count": 1,
+    "author_names": [
+      "NBC News"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:39:29+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "Why has Nigeria\u2019s national power grid crashed again?",
+    "summary": "Electricity cuts hit Africa&#039;s most populous nation and largest oil producer.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:48:26+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "Anti-govt protests erupt in Israel",
+    "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:04:24+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "Cuban president warns of \u2018Hell on Earth\u2019 if US invades",
+    "summary": "Cuban President Miguel Diaz-Canel says warns that there will be \u2018Hell on Earth\u2019 if anyone attacks the island nation.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:05:33+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+    "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+    "byline_count": 1,
+    "author_names": [
+      "Alex Collins"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:49:44+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "Discovering birdsong's secret language during my painful year",
+    "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+    "byline_count": 1,
+    "author_names": [
+      "Victoria Gill"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:17:49+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+    "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+    "byline_count": 1,
+    "author_names": [
+      "Lola Schroer"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:51:47+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "Serbia seeks international help to investigate factory explosion",
+    "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+    "byline_count": 1,
+    "author_names": [
+      "Joanna Hynds"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:00:53+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+    "byline_count": 1,
+    "author_names": [
+      "Joe Tidy"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:40:33+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "India's Kumar extends Asia record as Aspinall shines",
+    "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
+    "byline_count": 1,
+    "author_names": [
+      "Paul Higham"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:22:01+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "Jordan to execute three men for deadly church attack, state media say",
+    "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+    "byline_count": 1,
+    "author_names": [
+      "Al Jazeera Staff"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:54:42+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "Briefings against King over Lords plan must stop, says No 10",
+    "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+    "byline_count": 1,
+    "author_names": [
+      "Harriet Whitehead"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:21:26+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+    "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+    "byline_count": 1,
+    "author_names": [
+      "Basillioh Rukanga"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:15:27+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/c623j3r4g120o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "Jack Lowden would have made a tremendous Bond, says Slow Horses author",
+    "summary": "Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.",
+    "byline_count": 1,
+    "author_names": [
+      "Jenna Moon"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:06:55+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://fortune.com/2026/12/19/russia-hybrid-war-grey-zone-attacks-europe-nato-ukraine-invasion-prva-iskra-serbia-explosives-plant/",
+    "source": "Fortune",
+    "title": "Russia\u2019s \u2018everywhere war\u2019 includes over 400 incidents in Europe this year. Now the U.S. thinks it\u2019s behind the destruction of a vital explosives plant",
+    "summary": "\"Moscow is conducting a deliberate and sustained campaign of aggression against Europe (and the United States) across multiple domains, designed to meet its strategic ends without inviting a counterstrike.\"",
+    "byline_count": 1,
+    "author_names": [
+      "Jason Ma"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:55:29+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "Cacace beats Ball in thriller to retain world title",
+    "summary": "Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.",
+    "byline_count": 1,
+    "author_names": [
+      "David Mohan"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:39:27+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "title": "Police officers injured as Israel anti-government protests turn violent",
+    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "byline_count": 1,
+    "author_names": [
+      "Hafsa Khalil"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:05:23+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "Why are US servicemen leaving the military?",
+    "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he\u2019s far from alone.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:12:41+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "Thousands join Israel\u2019s biggest protest yet against new government",
+    "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+    "byline_count": 1,
+    "author_names": [
+      "Al Jazeera Staff"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T02:13:56+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+    "source": "CNBC",
+    "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+    "summary": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:05:22+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "Iraqi militias protest government disarmament order",
+    "summary": "Supporters of Iraq\u2019s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:00:05+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+    "source": "Al Jazeera English",
+    "title": "13 year old Iranian girl invades pitch to hug favourite player",
+    "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:41:09+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064",
+    "source": "ABC News",
+    "title": "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth",
+    "summary": "A lower-court ruling had found the ban unconstitutional.",
+    "byline_count": 1,
+    "author_names": [
+      "GENE JOHNSON Associated Press"
+    ],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:04:51+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html",
+    "source": "NYT",
+    "title": "Bob Woodward\u2019s Secrets",
+    "summary": "They all dish to Bob Woodward, perhaps because they fear everyone else is dishing to Bob Woodward.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T13:25:21+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html",
+    "source": "NYT",
+    "title": "What\u2019s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial",
+    "summary": "He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T01:05:48+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://thehill.com/homenews/administration/6292859-carlson-accuses-trump-miller-betrayal/",
+    "source": "The Hill",
+    "title": "Carlson says Trump, Miller \u2018betrayed\u2019 voters",
+    "summary": "Conservative commentator Tucker Carlson accused both President Trump and White House chief of staff Stephen Miller of betraying voters, saying they \u201conly cared about Israel.\u201d \u201cI feel like I did a lot more for them than they did for me and both of them betrayed their voters,\u201d Carslon said in a Friday episode of his&#8230;",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T22:50:44+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html",
+    "source": "NYT",
+    "title": "Doomscroll, Interrupted",
+    "summary": "I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T18:27:01+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
+    "source": "Politico",
+    "title": "JD Vance booed and heckled at Turning Point conference",
+    "summary": "The hostility from the crowd puts a harsh spotlight on the right\u2019s divisions as the VP weighs a 2028 bid.",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-19T23:00:47+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://thehill.com/homenews/sunday-talk-shows/6292911-sunday-shows-trump-epstein-congress-votes/",
+    "source": "The Hill",
+    "title": "Sunday shows preview: Congress blows past holiday exit date; Veto override rattles Trump",
+    "summary": "Congress is not ready to head home for the holidays just yet as lawmakers rush to take care of unfinished business, including approving executive branch nominations and moving key legislation, before Democrats take over in January. GOP leadership kept the Senate in session through the weekend in hopes of getting the party&#8217;s priority legislation passed.&#8230;",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:12:45+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/",
+    "source": "The Hill",
+    "title": "What to know about the automatic draft",
+    "summary": "Effective Friday, millions of young men are set to be automatically registered into the military draft pool, the database from which individuals could be called up to fight should conscription take place \u2014 something that hasn\u2019t happened since 1973. But the automatic draft registration, signed into law last year as part of the annual defense&#8230;",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:56:21+00:00",
+    "is_new": true
+  },
+  {
+    "link": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+    "source": "The Hill",
+    "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+    "summary": "First Lady Melania Trump hit back at Rep. Thomas Massie (R-Ky.) and demanded an apology Saturday after he suggested in a podcast interview there was \u201cembarrassing\u201d information about her in the Department of Justice&#8217;s (DOJ) files on convicted sex offender Jeffrey Epstein. \u201cI think there&#8217;s something really embarrassing to Melania in there and [President] Trump&#8230;",
+    "byline_count": 1,
+    "author_names": [],
+    "total_score": 0,
+    "matched_categories": [],
+    "first_seen_at": "2026-12-20T02:56:18.874063+00:00",
+    "published_parsed": "2026-12-20T00:34:13+00:00",
+    "is_new": true
+  },
+  {
     "link": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
     "source": "Variety",
     "title": "Box Office: \u2018Avengers: Doomsday\u2019 Breaks Opening Day Record With $180 Million on Friday, Unseating \u2018Spider-Man: Brand New Day\u2019",
@@ -8523,7 +9931,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:39:13+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942",
@@ -8536,7 +9944,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:54:14+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/",
@@ -8551,7 +9959,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
@@ -8566,7 +9974,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/",
@@ -8581,7 +9989,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:47:39+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/",
@@ -8596,7 +10004,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:08:06+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
@@ -8611,7 +10019,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:39:04+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/",
@@ -8626,7 +10034,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:00:30+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://deadline.com/2026/12/broadway-shows-closing-after-holidays-1237254971/",
@@ -8641,7 +10049,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:22:22+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917/",
@@ -8656,7 +10064,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:30:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/",
@@ -8671,7 +10079,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:36:54+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/",
@@ -8686,7 +10094,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://pagesix.com/2026/12/19/parents/mariah-careys-son-moroccan-towers-over-singer-during-family-holiday-trip-to-aspen/",
@@ -8701,7 +10109,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:11:23+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://pagesix.com/2026/12/19/celebrity-news/christina-ricci-seemingly-shades-justin-timberlake-following-documentary-release/",
@@ -8716,7 +10124,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:40:48+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.tmz.com/2026/12/19/rosie-odonnell-daughter-chelsea-released-from-prison/",
@@ -8731,7 +10139,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:44:59+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.tmz.com/2026/12/19/holiday-pajamas-sat/",
@@ -8746,7 +10154,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:00:23+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.tmz.com/2026/12/19/ja-rule-talks-luigi-mangione-prison-sentence/",
@@ -8761,7 +10169,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:49:54+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://pagesix.com/2026/12/19/entertainment/avengers-doomsday-shatters-box-office-record-with-180m-opening-day/",
@@ -8776,7 +10184,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:40:08+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://pagesix.com/2026/12/19/entertainment/nbc-backtracks-after-sparking-outrage-over-controversial-frosty-the-snowman-edit/",
@@ -8791,7 +10199,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:26:30+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://pagesix.com/2026/12/19/celebrity-news/chevy-chase-misses-christmas-vacation-screening-due-to-health-issues/",
@@ -8806,7 +10214,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:26:03+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://pagesix.com/2026/12/19/celebrity-news/carey-hart-reveals-dramatic-new-ink-with-tribute-to-his-kids-after-pink-files-for-divorce/",
@@ -8821,7 +10229,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:36:25+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.tmz.com/2026/12/19/melania-trump-responds-thomas-massie-epstein-files-claims/",
@@ -8836,7 +10244,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:17:23+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://pagesix.com/2026/12/19/style/kim-kardashian-takes-the-plunge-in-leather-and-fur-for-skims-holiday-party/",
@@ -8851,7 +10259,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:43:13+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://pagesix.com/2026/12/19/parents/rosie-odonnell-saved-by-son-after-terrifying-choking-scare/",
@@ -8866,7 +10274,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:14:48+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://pagesix.com/2026/12/19/celebrity-news/inside-kim-kardashians-500k-christmas-splurge-on-staffers/",
@@ -8881,7 +10289,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:04:10+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.tmz.com/2026/12/19/emilie-kiser-gives-birth-after-trigg-death/",
@@ -8896,7 +10304,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:27:58+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.tmz.com/2026/12/19/brian-thompson-laughing-with-sons-video/",
@@ -8911,7 +10319,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:33:23+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-news-liveblog-afd-beamte-verfassung-li.3591920",
@@ -8924,7 +10332,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:35:14+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304",
@@ -8939,7 +10347,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.sueddeutsche.de/sport/thomas-mueller-vancouver-mls-finale-li.3598222",
@@ -8954,7 +10362,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T07:16:39+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.sueddeutsche.de/sport/bundesliga-leipzig-dortmund-li.3598957",
@@ -8969,7 +10377,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:47:29+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.sueddeutsche.de/bayern/freie-waehler-aiwanger-niederbayern-fabian-mehring-sonja-rahm-kommentar-li.3597656",
@@ -8984,7 +10392,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:47:57+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/matthew-dellavedova-2026-tennis-season-itf-challenger/107496102",
@@ -8999,7 +10407,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:43:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.sueddeutsche.de/bayern/freie-waehler-bayern-parteivorsitz-wahl-fabian-mehring-sonja-rahm-li.3598338",
@@ -9014,7 +10422,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:45:14+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
@@ -9029,7 +10437,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:30:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.sueddeutsche.de/sport/bundesliga-ueberblick-14-spieltag-li.3598218",
@@ -9044,7 +10452,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:52:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968",
@@ -9059,7 +10467,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:21:16+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/hard-quiz-tom-gleeson-weekly-trivia/107341652",
@@ -9072,7 +10480,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:30:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892",
@@ -9087,7 +10495,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
@@ -9100,7 +10508,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:51:13+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756",
@@ -9115,7 +10523,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:30:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/bens-place-food-charity-brings-hope-families-in-need/107518396",
@@ -9130,7 +10538,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:12:28+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/ambulance-response-times-tasmania-get-worse-paramedic-story/107507362",
@@ -9143,7 +10551,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:59:35+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/night-patrol-amoonguna-nt-communities-children-wandering-streets/107344456",
@@ -9158,7 +10566,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:04:49+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660",
@@ -9171,7 +10579,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:28:03+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374",
@@ -9186,7 +10594,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:42:04+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/heritage-buildings-get-new-lease-on-life/107504976",
@@ -9201,7 +10609,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:30:39+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930",
@@ -9214,7 +10622,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:16:17+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/maternity-care-public-hospitals-overnight-family-support-plea/107489434",
@@ -9229,7 +10637,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:32:27+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814",
@@ -9244,7 +10652,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:13:55+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978",
@@ -9259,7 +10667,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:06:19+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.latimes.com/california/story/2026-12-19/random-unprovoked-attack-in-west-hollywood-leaves-tourist-with-bloody-injuries-officials-say",
@@ -9274,7 +10682,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:49:40+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/qld-fatal-house-fire-southport/107520978",
@@ -9287,7 +10695,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:48:53+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/sunshine-coast-council-cyber-vishing-scam/107519864",
@@ -9302,7 +10710,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:01:02+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.latimes.com/sports/rams/story/2026-12-19/rams-pass-rush-struggling-sacks-dallas-cowboys",
@@ -9317,7 +10725,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T12:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.latimes.com/world-nation/story/2026-12-19/words-that-defined-2026-tell-story-about-our-anxieties-aspirations",
@@ -9332,7 +10740,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:50:19+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.latimes.com/travel/story/2026-12-19/disneyland-gets-extension-to-continue-operating-autopia-gas-powered-cars",
@@ -9347,7 +10755,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:07:08+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.latimes.com/california/story/2026-12-19/two-earthquakes-rattle-los-angeles-area-early-saturday",
@@ -9362,7 +10770,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:41:24+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944",
@@ -9375,7 +10783,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:16:42+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.washingtonpost.com/nation/2026/12/19/denials-climb-einstein-visa-that-melania-trump-used/",
@@ -9388,7 +10796,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:35:03+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.washingtonpost.com/business/2026/12/19/ny-governor-veto-nations-strictest-ban-algorithmic-pricing/",
@@ -9401,7 +10809,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:32:35+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.washingtonpost.com/politics/2026/12/19/oklahoma-becomes-first-state-sue-doj-records-under-new-epstein-files-law/",
@@ -9414,7 +10822,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:15:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.washingtonpost.com/nation/2026/12/19/critics-slam-flock-plan-erase-records-that-helped-expose-police-abuse/",
@@ -9427,7 +10835,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:18:40+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.washingtonpost.com/politics/2026/12/19/senate-passes-resolution-honoring-wnba-champs-after-objections-ted-cruz/",
@@ -9440,7 +10848,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:30:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.washingtonpost.com/politics/2026/12/19/what-know-about-epstein-files-transparency-act-ii/",
@@ -9453,7 +10861,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:14:47+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
@@ -9468,7 +10876,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:46:30+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.washingtonpost.com/politics/2026/12/19/vance-defiant-hecklers-try-overtake-turning-point-speech/",
@@ -9481,7 +10889,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:28:57+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.washingtonpost.com/politics/2026/12/19/jeffries-says-trumps-6-billion-arms-sale-israel-is-unacceptable/",
@@ -9494,7 +10902,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:54:32+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.washingtonpost.com/nation/2026/12/19/four-men-arrested-connection-with-shooting-that-killed-florida-camper/",
@@ -9507,7 +10915,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:21:40+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbc.ca/news/world/israel-protests-arabs-government-netanyahu-9.7468973?cmp=rss",
@@ -9522,7 +10930,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:00:21+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610?cmp=rss",
@@ -9537,7 +10945,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T03:29:28+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
@@ -9552,7 +10960,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:43:58+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbc.ca/news/canada/aklavik-nwt-power-outage-9.7468831?cmp=rss",
@@ -9567,7 +10975,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:49:14+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800?cmp=rss",
@@ -9582,7 +10990,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:04:40+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957?cmp=rss",
@@ -9597,7 +11005,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:41:30+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbc.ca/news/canada/manitoba/semi-train-crash-portage-la-prairie-9.7468767?cmp=rss",
@@ -9612,7 +11020,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T15:28:14+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826?cmp=rss",
@@ -9627,7 +11035,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-11T17:16:07+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879?cmp=rss",
@@ -9642,7 +11050,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:37:02+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
@@ -9655,7 +11063,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378372/hong-kong-back-its-reinvention-not-return",
@@ -9670,7 +11078,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:30:05+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
@@ -9685,7 +11093,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:19:05+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
@@ -9700,7 +11108,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:07:15+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
@@ -9715,7 +11123,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:00:09+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
@@ -9728,7 +11136,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:46:55+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
@@ -9741,7 +11149,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:19:35+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
@@ -9754,7 +11162,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:22:24+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
@@ -9769,7 +11177,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:52:54+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
@@ -9782,7 +11190,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:28:57+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
@@ -9795,7 +11203,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:20:20+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://feeds.texastribune.org/link/16799/17572939/texas-justice-james-sullivan-us-senate-trump",
@@ -9810,7 +11218,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:42:08+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
@@ -9823,7 +11231,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:04:30+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
@@ -9838,7 +11246,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:33:09+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
@@ -9851,7 +11259,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:52:46+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
@@ -9866,7 +11274,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:24:59+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
@@ -9881,7 +11289,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:02:06+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
@@ -9894,7 +11302,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:00:48+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
@@ -9909,7 +11317,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:53:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
@@ -9922,7 +11330,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:52:16+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
@@ -9937,7 +11345,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:56:48+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
@@ -9952,7 +11360,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:10:29+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
@@ -9965,7 +11373,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:53:46+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://feeds.texastribune.org/link/16799/17572976/texas-data-centers-sales-tax-exemption-estimate-2027-2028",
@@ -9980,7 +11388,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:30:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
@@ -9993,7 +11401,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:00:39+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
@@ -10008,7 +11416,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:25:53+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/video/121926-cbs-saturday-morning/",
@@ -10021,7 +11429,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T14:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/video/teaching-kids-about-gratitude-in-a-season-of-gift-giving/",
@@ -10034,7 +11442,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:12:18+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://fortune.com/2026/12/19/americans-ai-negative-pew-survey-1-trillion-investment/",
@@ -10049,7 +11457,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:52:57+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
@@ -10064,7 +11472,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:04:59+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/video/dunesday-weekend-could-break-box-office-records/",
@@ -10077,7 +11485,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:17:03+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/video/nycs-iconic-plaza-hotel-prepares-to-close-for-yearslong-renovations/",
@@ -10090,7 +11498,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:22:02+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-over-35-years-in-prison/",
@@ -10103,7 +11511,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T15:23:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://fortune.com/2026/12/19/us-economy-jobs-trend-pace-negative-payrolls-gdp-growth-net-immigration-loss-labor-force-unemployment-rate/",
@@ -10118,7 +11526,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:43:14+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/video/mentalist-oz-pearlman-talks-new-special-magic-of-the-mind/",
@@ -10131,7 +11539,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:48:26+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/video/this-nyc-indian-restaurant-won-a-michelin-star-in-its-first-year/",
@@ -10144,7 +11552,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:48:16+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://abcnews.com/video/139059735/",
@@ -10157,7 +11565,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T15:43:19+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
@@ -10172,7 +11580,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:24:53+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://abcnews.com/video/139061427/",
@@ -10185,7 +11593,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:32:14+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470",
@@ -10200,7 +11608,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:37:54+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/video/saturday-sessions-kat-edmonson-performs-its-snowing/",
@@ -10213,7 +11621,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:41:20+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/video/saturday-sessions-kat-edmonson-sings-christmas-time-is-here/",
@@ -10226,7 +11634,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:39:44+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
@@ -10241,7 +11649,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:52:31+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
@@ -10256,7 +11664,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:50:38+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
@@ -10269,7 +11677,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:19:15+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
@@ -10282,7 +11690,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:18:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
@@ -10297,7 +11705,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:19:58+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cbsnews.com/video/saturday-sessions-kat-edmonson-sings-have-your-merry-christmas-with-me/",
@@ -10310,7 +11718,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:40:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
@@ -10323,7 +11731,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:56:50+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
@@ -10338,7 +11746,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:49:01+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
@@ -10351,7 +11759,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T23:37:55+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
@@ -10366,7 +11774,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:38:17+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
@@ -10381,7 +11789,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T15:59:59+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
@@ -10396,7 +11804,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:46:10+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
@@ -10411,7 +11819,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:58:13+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
@@ -10426,7 +11834,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:09:04+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
@@ -10441,7 +11849,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:02:29+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
@@ -10456,7 +11864,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:30:48+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.businessinsider.com/grandparents-family-vacations-instead-christmas-gifts-2026-12",
@@ -10471,7 +11879,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:42:01+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bloomberg.com/news/articles/2026-12-19/bangladesh-clashes-leave-seven-dead-as-violence-spreads",
@@ -10484,7 +11892,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:34:56+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.bloomberg.com/news/articles/2026-12-19/three-people-survive-us-strike-on-suspected-drug-smuggling-boat",
@@ -10497,7 +11905,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:55:54+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
@@ -10512,7 +11920,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:00:36+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.businessinsider.com/small-family-christmas-abroad-holiday-envious-of-larger-ones-2026-12",
@@ -10527,7 +11935,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:37:01+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
@@ -10542,7 +11950,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T22:31:42+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
@@ -10557,7 +11965,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12",
@@ -10572,7 +11980,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:06:34+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers",
@@ -10585,7 +11993,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:34:37+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.businessinsider.com/maui-family-vacation-kids-age-gap-couples-trip-2026-12",
@@ -10600,7 +12008,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:19:01+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
@@ -10615,7 +12023,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:36:25+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.businessinsider.com/slate-ev-truck-fleet-pentagon-military-government-job-2026-12",
@@ -10630,7 +12038,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:33:18+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
@@ -10645,7 +12053,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:23:18+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
@@ -10660,7 +12068,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:05:57+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/policy/healthcare/6292665-cdc-reports-measles-outbreak-deaths/",
@@ -10673,7 +12081,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:27:04+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/homenews/house/6291479-democrats-propose-doj-reform-bills/",
@@ -10686,7 +12094,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
@@ -10699,7 +12107,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:41:35+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
@@ -10712,7 +12120,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:27:04+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/opinion/campaign/6282443-ocasio-cortez-senate-run/",
@@ -10725,7 +12133,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
@@ -10740,7 +12148,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:26:42+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/homenews/state-watch/6292711-americans-support-of-death-penalty/",
@@ -10753,7 +12161,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:51:31+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/homenews/state-watch/6292724-burchett-tennessee-gop-shift/",
@@ -10766,7 +12174,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:13:38+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/opinion/6286833-american-dream-dead/",
@@ -10779,7 +12187,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/",
@@ -10792,7 +12200,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:43:28+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/opinion/immigration/6289168-democrats-plan-immigration-reform/",
@@ -10805,7 +12213,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T19:00:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/homenews/senate/6292790-thune-heritage-foundation-roberts-criticism-irrelevant/",
@@ -10818,7 +12226,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:53:32+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/",
@@ -10831,7 +12239,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:57:29+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/homenews/administration/6292792-john-mcentee-trump-iran-war-mistake/",
@@ -10844,7 +12252,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:37:33+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/",
@@ -10857,7 +12265,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:25:37+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.theatlantic.com/newsletters/2026/12/anti-aging-obsession-america/689881/?utm_source=feed",
@@ -10870,7 +12278,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:43:00+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.theatlantic.com/photography/2026/12/day-19-2026-space-telescope-advent-calendar-distant-cluster-galaxies/689742/?utm_source=feed",
@@ -10883,7 +12291,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:50:21+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.theatlantic.com/national/2026/12/republicans-breaking-with-trump-washington-week/689880/?utm_source=feed",
@@ -10896,7 +12304,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T16:58:48+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
@@ -10909,7 +12317,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T10:02:02+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
@@ -10922,7 +12330,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T20:04:12+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
@@ -10935,7 +12343,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:38:35+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
@@ -10948,7 +12356,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T18:17:53+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
@@ -10961,7 +12369,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T17:01:05+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
@@ -10974,7 +12382,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:26:29+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
@@ -10987,7 +12395,7 @@
     "matched_categories": [],
     "first_seen_at": "2026-12-19T22:40:54.979048+00:00",
     "published_parsed": "2026-12-19T21:48:06+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "link": "https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/",
