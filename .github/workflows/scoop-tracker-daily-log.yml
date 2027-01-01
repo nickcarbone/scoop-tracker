@@ -4,7 +4,7 @@ on:
   schedule:
     # Once/day, 23:50 UTC -- deliberately just before midnight rollover, and
     # after the day's last 4-hourly pipeline run (scoop-tracker.yml runs at
-    # 00/04/08/12/16/20 UTC), so this captures as much of the day as possible.
+    # 00/04/08/12/16/20 UTC, plus 5:50am New York time), so this captures as much of the day as possible.
     - cron: "50 23 * * *"
   workflow_dispatch: {}   # manual trigger from the Actions tab
 
