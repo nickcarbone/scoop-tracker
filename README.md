@@ -88,7 +88,7 @@ piping into whatever comes next).
 2. No secrets needed — the workflow only needs the default `GITHUB_TOKEN` (already
    available) to commit results back, granted via `permissions: contents: write`
    in the workflow file.
-3. Runs every 4 hours, plus once at 5:50am New York time, via `.github/workflows/scoop-tracker.yml`, or trigger
+3. Runs every 4 hours, plus once at about 6am New York time when Rise and Set asks for it, via `.github/workflows/scoop-tracker.yml`, or trigger
    manually from the Actions tab (`workflow_dispatch`).
 4. Each run: ingests all feeds, skips enrichment for any URL already in
    `scoop_tracker.db` (see below), scores only genuinely new articles, regenerates

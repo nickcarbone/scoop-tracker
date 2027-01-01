@@ -8,12 +8,13 @@ on:
     # each run's marginal footprint small, but the schedule itself should stay
     # conservative rather than relying on caching alone to be polite.
     - cron: "0 */4 * * *"
-    # One extra run at 5:50am New York time, so the Rise and Set morning edition
-    # (nickcarbone/rise-and-set, built from 6:17am) starts from fresh stories.
-    # GitHub's schedule is in UTC, so there is one entry for summer time and one
-    # for winter time. The "gate" job lets only the right one through.
-    - cron: "50 9 * * *"    # 5:50am in summer (UTC-4)
-    - cron: "50 10 * * *"   # 5:50am in winter (UTC-5)
+  # The Rise and Set morning edition (nickcarbone/rise-and-set) asks for a fresh
+  # run at about 6am New York time by updating this file. GitHub often starts
+  # scheduled runs hours late or skips them; a push starts one straight away.
+  # The bot's own commits don't touch the file, so this can't loop.
+  push:
+    branches: [main]
+    paths: [".github/run-request.txt"]
   workflow_dispatch: {}   # lets you trigger a run manually from the Actions tab
 
 concurrency:
@@ -24,28 +25,7 @@ permissions:
   contents: write   # commit the report back, and read/write the db-store release
 
 jobs:
-  # Goes by which schedule entry fired, not by the clock, so a run that GitHub
-  # starts late still counts.
-  gate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 2
-    outputs:
-      go: ${{ steps.check.outputs.go }}
-    steps:
-      - id: check
-        env:
-          SCHEDULE: ${{ github.event.schedule }}
-        run: |
-          offset=$(TZ=America/New_York date +%z)
-          go=true
-          if [ "$SCHEDULE" = "50 9 * * *" ] && [ "$offset" != "-0400" ]; then go=false; fi
-          if [ "$SCHEDULE" = "50 10 * * *" ] && [ "$offset" != "-0500" ]; then go=false; fi
-          echo "schedule='$SCHEDULE' offset=$offset go=$go"
-          echo "go=$go" >> "$GITHUB_OUTPUT"
-
   run:
-    needs: gate
-    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
